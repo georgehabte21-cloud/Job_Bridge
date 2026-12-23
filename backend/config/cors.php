@@ -1,4 +1,3 @@
-
 <?php
 
 return [
@@ -9,6 +8,9 @@ return [
     'allowed_origins' => [
         'http://localhost:5173',
         'http://127.0.0.1:5173',
+
+        // Deployed Netlify frontend
+        'https://job-bridge-w7u5.netlify.app',
     ],
 
     'allowed_origins_patterns' => [],
